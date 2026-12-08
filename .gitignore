@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# The MRL Eye dataset is downloaded separately and never committed.
+mrlEyes_2018_01/
